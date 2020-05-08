@@ -1,0 +1,13 @@
+# 『プログラミングTypeScript』の正誤表
+
+下記の誤りがありました。お詫びして訂正いたします。
+
+本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
+
+### 第1刷
+
+|頁                   |誤           |正  |
+|:--                  |:--          |:-- |
+|5章 P.92 下から5行目 |抽象ロパティ |抽象プロパティ |
+|付録H P.310 図H-1    |<img src=https://user-images.githubusercontent.com/8306554/81376220-09678300-913e-11ea-8ed5-6001d8c4347c.png width=300> |<img src=https://user-images.githubusercontent.com/8306554/81376283-27cd7e80-913e-11ea-9558-abeb9256283f.png width=300> |
+
