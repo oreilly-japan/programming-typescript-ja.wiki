@@ -6,8 +6,8 @@
 
 ### 第1刷
 
-|頁                   |誤           |正  |
-|:--                  |:--          |:-- |
-|5章 P.92 下から5行目 |抽象ロパティ |抽象プロパティ |
-|付録H P.310 図H-1    |<img src=https://user-images.githubusercontent.com/8306554/81376220-09678300-913e-11ea-8ed5-6001d8c4347c.png width=300> |<img src=https://user-images.githubusercontent.com/8306554/81376283-27cd7e80-913e-11ea-9558-abeb9256283f.png width=300> |
-
+|頁                    |誤           |正  |
+|:--                   |:--          |:-- |
+|5章 P.92 下から5行目  |抽象ロパティ |抽象プロパティ |
+|6章 P.123 下から3行目 |`function birdToCrow(d: Bird): Crow {` |`function birdToCrow(b: Bird): Crow {` |
+|付録H P.310 図H-1     |<img src=https://user-images.githubusercontent.com/8306554/81376220-09678300-913e-11ea-8ed5-6001d8c4347c.png width=300> |<img src=https://user-images.githubusercontent.com/8306554/81376283-27cd7e80-913e-11ea-9558-abeb9256283f.png width=300> |
