@@ -11,3 +11,4 @@
 |5章 P.92 下から5行目  |抽象ロパティ |抽象プロパティ |
 |6章 P.150 18行目      |もし条件型の分配特性がなかったら、`never`で終わっていたところでした |もし条件型の分配特性がなかったら、`boolean \| number \| string`で終わっていたところでした |
 |付録H P.310 図H-1     |<img src=https://user-images.githubusercontent.com/8306554/81376220-09678300-913e-11ea-8ed5-6001d8c4347c.png width=300> |<img src=https://user-images.githubusercontent.com/8306554/81376283-27cd7e80-913e-11ea-9558-abeb9256283f.png width=300> |
+|練習問題の解答 P.328 24行目 |`is([1], [1, 2], [1, 2, 3]) // false` |`is(1, 1, 1) // true`<br>`is(1, 2, 3) // false` |
