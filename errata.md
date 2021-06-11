@@ -8,7 +8,8 @@
 
 |頁                    |誤           |正  |
 |:--                   |:--          |:-- |
-|7章 P.173 19行目   |`.map(parse))` |`.map(parse)` |
+|5章 P.108 13行目      |`let Name = this.constructor.name` |`let Name = super.constructor.name` |
+|7章 P.173 19行目      |`.map(parse))` |`.map(parse)` |
 
 ### 第2刷まで
 
