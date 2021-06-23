@@ -9,6 +9,8 @@
 |頁                    |誤           |正  |
 |:--                   |:--          |:-- |
 |5章 P.108 13行目      |`let Name = this.constructor.name` |`let Name = super.constructor.name` |
+|6章 P.144 下から7行目 |`type Currency = {` |`export type Currency = {` |
+|6章 P.144 下から3行目 |`let Currency = {` |`export let Currency = {` |
 |7章 P.173 19行目      |`.map(parse))` |`.map(parse)` |
 
 ### 第2刷まで
