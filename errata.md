@@ -12,8 +12,8 @@
 |6章 P.144 下から7行目 |`type Currency = {` |`export type Currency = {` |
 |6章 P.144 下から3行目 |`let Currency = {` |`export let Currency = {` |
 |6章 P.161 下から5行目 |`*exclude*: [` |`"exclude": [` |
-|7章 P.166 12行目 |`return prompt('When is your birthday?')` |`return prompt('When is your birthday?') || ''` |
-|7章 P.173 18,19行目      |`flatten(ask())`<br>&nbsp;`  .map(parse))` |`flatten(ask().map(parse))` |
+|7章 P.166 12行目      |`return prompt('When is your birthday?')` |`return prompt('When is your birthday?') + ''` |
+|7章 P.173 18,19行目   |`flatten(ask())`<br>&nbsp;`  .map(parse))` |`flatten(ask().map(parse))` |
 
 ### 第2刷まで
 
