@@ -4,6 +4,12 @@
 
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
+### 第5刷まで
+
+|頁                    |誤           |正  |
+|:--                   |:--          |:-- |
+|4章 P.68 8行目        |`(array: unknown[], f: unknown) => unknown[]` |`(array: unknown[], f: unknown) : unknown[]` |
+
 ### 第3刷まで
 
 |頁                    |誤           |正  |
