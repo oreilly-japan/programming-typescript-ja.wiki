@@ -8,7 +8,7 @@
 
 |頁                    |誤           |正  |
 |:--                   |:--          |:-- |
-|4章 P.68 8行目        |`(array: unknown[], f: unknown) => unknown[]` |`(array: unknown[], f: unknown) : unknown[]` |
+|4章 P.68 8行目        |`(array: unknown[], f: unknown) => unknown[]` |`(array: unknown[], f: unknown): unknown[]` |
 
 ### 第3刷まで
 
